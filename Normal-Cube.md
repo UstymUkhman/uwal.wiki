@@ -1,4 +1,4 @@
-**Bare minimum example to produce a normal shaded cube with using version `0.1.0` and above.**
+Minimal example to produce a normal shaded cube using version `0.1.0` and above.
 
 ```javascript
 import { Device, PerspectiveCamera, CubeGeometry } from "uwal";
