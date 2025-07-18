@@ -24,10 +24,8 @@ struct VertexOutput
 @fragment fn fragment(@location(0) normal: vec3f) -> @location(0) vec4f
 {
     return vec4f(normalize(normal), 1.0);
-}
-`;
+}`;
 
-/** @type {HTMLAnchorElement} */
 const canvas = document.createElement("canvas");
 document.documentElement.appendChild(canvas );
 
