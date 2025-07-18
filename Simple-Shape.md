@@ -1,4 +1,4 @@
-**Bare minimum example to produce a simple quad shape using version `0.1.0` and above.**
+Minimal example to produce a simple quad shape using version `0.1.0` and above.
 
 ```javascript
 import { Device, Shaders, Shape } from "uwal";
