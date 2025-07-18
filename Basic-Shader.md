@@ -14,6 +14,9 @@ const Gradient = /* wgsl */`
     return vec4f((vec2f(0, 1) - position.xy / resolution.xy) * vec2f(-1, 1), 0, 1);
 }`;
 
+const canvas = document.createElement("canvas");
+document.documentElement.appendChild(canvas );
+
 const Renderer = new (await Device.Renderer(canvas));
 Renderer.SetCanvasSize(innerWidth, innerHeight);
 const RenderPipeline = new Renderer.Pipeline();
