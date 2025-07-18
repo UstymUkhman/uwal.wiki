@@ -4,7 +4,7 @@ Minimal example to produce a simple quad shape using version `0.1.0` and above.
 import { Device, Shaders, Shape } from "uwal";
 
 const canvas = document.createElement("canvas");
-document.documentElement.appendChild(canvas );
+document.documentElement.appendChild(canvas);
 
 const Renderer = new (await Device.Renderer(canvas));
 Renderer.SetCanvasSize(innerWidth, innerHeight);
