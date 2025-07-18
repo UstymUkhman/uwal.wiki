@@ -29,7 +29,7 @@ struct VertexOutput
 }`;
 
 const canvas = document.createElement("canvas");
-document.documentElement.appendChild(canvas );
+document.documentElement.appendChild(canvas);
 
 const Renderer = new (await Device.Renderer(canvas));
 Renderer.SetCanvasSize(innerWidth, innerHeight);
