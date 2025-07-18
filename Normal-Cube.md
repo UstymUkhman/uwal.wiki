@@ -1,3 +1,5 @@
+**Bare minimum example to produce a normal shaded cube with using version `0.1.0` and above.**
+
 ```javascript
 import { Device, PerspectiveCamera, CubeGeometry } from "uwal";
 import { mat4 } from "wgpu-matrix";
@@ -61,3 +63,7 @@ CubePipeline.SetBindGroups(
 cube.Update();
 Renderer.Render();
 ```
+
+When this code works as expected, it will produce the following image:
+
+![cube](https://github.com/user-attachments/assets/a079c277-2883-407d-bfd1-153fec670f73)
